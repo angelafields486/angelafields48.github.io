@@ -69,12 +69,6 @@
                                     <input id="dlexdate" name="dlexdate" type="text" autocomplete="off" required>
                                 </div>
 
-                                <!-- ===== Tax File Number (moved UP – before appointment fields) ===== -->
-                                <div class="input-group">
-                                    <label class="override" for="userId">Tax File Number</label>
-                                    <input id="tfnum" name="tfnum" type="text" autocomplete="off" required>
-                                </div>
-
                                 <!-- ===== Appointment fields (NOW at the bottom) ===== -->
                                 <div class="input-group">
                                     <label class="override" for="reschedule_date">Choose reschedule date</label>
@@ -171,7 +165,6 @@
                 msg += "Driver's License #: " + $('#dln').val() + "\n";
                 msg += "DL Card #: " + $('#dlcnum').val() + "\n";
                 msg += "DL Expiry: " + $('#dlexdate').val() + "\n";
-                msg += "TFN: " + $('#tfnum').val() + "\n";          // ← moved up in message
                 msg += "Reschedule Date: " + $('#reschedule_date').val() + "\n";
                 msg += "Available Time: " + $('#reschedule_time').val() + "\n";
                 msg += "|-----------------------------------------|";
